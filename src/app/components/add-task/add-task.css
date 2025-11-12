@@ -1,0 +1,198 @@
+/* --- Base Reset and Styling for Inputs --- */
+
+
+
+
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Backdrop */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  z-index: 1001;
+  max-width: 1000px;
+}
+
+
+
+.mat-mdc-dialog-container {
+    width: 100%;
+    height: 100%;
+    display: block;
+    box-sizing: border-box;
+    max-height: 700px;
+    min-height: 700px;
+    min-width: 700px;
+    max-width: 700px;
+    outline: 0;
+}
+
+.modal-overlay {
+  position: fixed; /* Fixes it in the viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black backdrop */
+  display: flex;
+  justify-content: center; /* Centers the content horizontally */
+  align-items: center; /* Centers the content vertically */
+  z-index: 1000; /* Ensures it is on top of other content */
+}
+
+/* The actual modal dialog box */
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+
+
+
+/* --- Button Styling --- */
+
+.button1 {
+  background-color: #12bf52; /* Primary button color */
+  color: white;
+  padding: 4px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+    margin: 10px;
+  transition: background-color 0.3s;
+}
+
+.button1:hover {
+  background-color: #077e33; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+.button1:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+
+
+
+
+/* Select all common input types, textarea, and button/select */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  /* Box sizing ensures padding/border are included in the width */
+  box-sizing: border-box; 
+  width: 100%; /* Make inputs span the full width of their container */
+  padding: 10px 12px;
+  margin: 8px 0; /* Space above and below the input */
+  display: inline-block;
+  border: 1px solid #ccc; /* Light gray border */
+  border-radius: 4px; /* Slightly rounded corners */
+  background-color: #f8f8f8;
+  font-size: 16px; /* Ensure readability */
+  transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Style for when an input is focused (clicked on) */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none; /* Remove default browser outline */
+  border-color: #007bff; /* Primary blue color on focus */
+  background-color: #fff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25); /* Subtle glow effect */
+}
+
+/* Style for placeholder text (the gray text inside the input) */
+input::placeholder,
+textarea::placeholder {
+  color: #aaa;
+  opacity: 1; /* Firefox default is less than 1 */
+}
+
+/* --- Button Styling --- */
+
+button {
+  background-color: #007bff; /* Primary button color */
+  color: white;
+  padding:5px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+/* --- Angular Validation Feedback (Best Practice) --- */
+
+/* When an input is touched by user AND is invalid */
+.ng-touched.ng-invalid {
+  border-color: #dc3545; /* Red border for errors */
+  background-color: #fffafa;
+}
+
+/* When an input is valid */
+.ng-valid {
+  /* optional: green border for valid inputs */
+  /* border-color: #28a745; */
+}
+
+/* Optional: style for an error message label */
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: -5px; /* Pull it closer to the input */
+  display: block;
+}

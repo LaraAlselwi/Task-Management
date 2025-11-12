@@ -1,0 +1,22 @@
+/* This adds 20 pixels of space BELOW any element that uses this class */
+.component-spacer {
+  margin-bottom: 200px; 
+}
+
+/* Or target the component selectors directly */
+app-add-task {
+  display: block; /* Components are inline by default, make them block to respect margins */
+  margin-bottom: 20px;
+}
+
+app-task-list {
+  display: block;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+
+

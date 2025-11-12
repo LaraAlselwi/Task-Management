@@ -1,0 +1,483 @@
+
+/* --- Base Reset and Styling for Inputs --- */
+
+
+
+
+
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Backdrop */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  z-index: 1001;
+  max-width: 1000px;
+}
+
+
+
+.mat-mdc-dialog-container {
+    width: 100%;
+    height: 100%;
+    display: block;
+    box-sizing: border-box;
+    max-height: 700px;
+    min-height: 700px;
+    min-width: 700px;
+    max-width: 700px;
+    outline: 0;
+}
+
+.modal-overlay {
+  position: fixed; /* Fixes it in the viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black backdrop */
+  display: flex;
+  justify-content: center; /* Centers the content horizontally */
+  align-items: center; /* Centers the content vertically */
+  z-index: 1000; /* Ensures it is on top of other content */
+}
+
+/* The actual modal dialog box */
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+
+
+
+/* --- Button Styling --- */
+
+.button1 {
+  background-color: #12bf52; /* Primary button color */
+  color: white;
+  padding: 4px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+    margin: 10px;
+  transition: background-color 0.3s;
+}
+
+.button1:hover {
+  background-color: #077e33; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+.button1:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.align-right {
+  text-align: right; /* Aligns content to the right */
+}
+table td:nth-child(3),
+table th:nth-child(3) {
+  text-align: right;
+}
+.right-aligned-row {
+  text-align: right; /* All <td>s in this row will align right */
+}
+
+
+/* Select all common input types, textarea, and button/select */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+  /* Box sizing ensures padding/border are included in the width */
+  box-sizing: border-box; 
+  width: 100%; /* Make inputs span the full width of their container */
+  padding: 10px 12px;
+  margin: 8px 0; /* Space above and below the input */
+  display: inline-block;
+  border: 1px solid #ccc; /* Light gray border */
+  border-radius: 4px; /* Slightly rounded corners */
+  background-color: #f8f8f8;
+  font-size: 16px; /* Ensure readability */
+  transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Style for when an input is focused (clicked on) */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none; /* Remove default browser outline */
+  border-color: #007bff; /* Primary blue color on focus */
+  background-color: #fff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25); /* Subtle glow effect */
+}
+
+/* Style for placeholder text (the gray text inside the input) */
+input::placeholder,
+textarea::placeholder {
+  color: #aaa;
+  opacity: 1; /* Firefox default is less than 1 */
+}
+
+/* --- Button Styling --- */
+
+button {
+  background-color: #007bff; /* Primary button color */
+  color: white;
+  padding:5px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+
+/* --- Angular Validation Feedback (Best Practice) --- */
+
+/* When an input is touched by user AND is invalid */
+.ng-touched.ng-invalid {
+  border-color: #dc3545; /* Red border for errors */
+  background-color: #fffafa;
+}
+
+/* When an input is valid */
+.ng-valid {
+  /* optional: green border for valid inputs */
+  /* border-color: #28a745; */
+}
+
+/* Optional: style for an error message label */
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: -5px; /* Pull it closer to the input */
+  display: block;
+}
+
+.libletitel {
+  /* Typography */
+  font-size: 1.25rem;       /* Slightly larger than body text */
+  font-weight: 600;        /* Semi-bold */
+  color: #333;             /* Dark gray for good contrast */
+  font-family: sans-serif; 
+
+  /* Spacing and Layout */
+  margin-top: 25px;        /* Space above the heading */
+     /* Space below the heading before content */
+  padding-top: 10px;    /* Space for the line below */
+  
+  /* Visual separation */
+  border-bottom: 2px solid #eee; /* A thin, light gray line underneath */
+}
+
+
+h2 {
+  /* الطباعة (Typography) */
+  font-size: 1.5rem;          /* حجم خط كبير (حوالي 40 بكسل) */
+  font-weight: 700;           /* عريض (Bold) */
+  color: #2c3e50;             /* لون داكن وقوي (أزرق داكن/فحمي) */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  /* المسافات (Spacing) */
+  margin-top: 20px;              /* إزالة المسافة العلوية الافتراضية إذا لزم الأمر */
+  margin-bottom: 20px;        /* مسافة جيدة أسفل العنوان */
+  padding: 10px;       /* مسافة داخلية سفلية */
+  
+  /* اللمسة البصرية */
+  border-bottom: 1px solid #b9bbbb; /* خط سفلي بلون العلامة التجارية */
+}
+
+
+.container-grid1 {
+  display: grid; /* Use grid instead of flex */
+  grid-template-columns: repeat(2, 1fr); /* Example grid setup */
+  
+  justify-items: left; /* Aligns content within grid cells horizontally */
+  
+  /* Or use justify-content to align the grid tracks themselves within the container space: */
+  /* justify-content: center; */
+  /* justify-content: space-around; */
+  
+}
+.container-grid {
+  display: grid; /* Use grid instead of flex */
+  grid-template-columns: repeat(4, 1fr); /* Example grid setup */
+  
+  justify-items: right; /* Aligns content within grid cells horizontally */
+  
+  /* Or use justify-content to align the grid tracks themselves within the container space: */
+  /* justify-content: center; */
+  /* justify-content: space-around; */
+  
+}
+/* You can add global styles to this file, and also import other style files */
+/* The overlay darkens the background and takes up the full screen */
+.button-container {
+ /* Moves content to the end/right */
+font-size: large;
+  padding:10px 30px;
+size: 100%;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Backdrop */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  z-index: 1001;
+  max-width: 400px;
+}
+
+
+.mat-mdc-dialog-container {
+    width: 100%;
+    height: 100%;
+    display: block;
+    box-sizing: border-box;
+    max-height: 700px;
+    min-height: 700px;
+    min-width: 700px;
+    max-width: 700px;
+    outline: 0;
+}
+
+.modal-overlay {
+  position: fixed; /* Fixes it in the viewport */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(218, 223, 224, 0.6); /* Semi-transparent black backdrop */
+  display: flex;
+  justify-content: center; /* Centers the content horizontally */
+  align-items: center; /* Centers the content vertically */
+  z-index: 1000; /* Ensures it is on top of other content */
+}
+
+/* The actual modal dialog box */
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 5px 15px rgba(247, 247, 247, 0.3);
+  z-index: 1001;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* --- تصميم جدول أنيق وداكن --- */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse; /* لإزالة الفجوات بين الحدود */
+  margin: 25px 0;
+  font-size: 1rem; /* حجم خط مريح للقراءة */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-width: 400px;
+  box-shadow: 0 0 10px rgba(247, 250, 254, 0.1); /* ظل خفيف لإضافة عمق */
+  border-radius: 8px; /* حواف مستديرة قليلاً */
+  overflow: hidden; /* لضمان تطبيق الحواف المستديرة على الرأس */
+}
+
+/* رأس الجدول (Header) */
+.modern-table thead tr {
+  background-color: #fdf6f6; /* لون خلفية داكن للرأس */
+  color: #000000; /* نص أبيض */
+  text-align: left;
+  font-weight: 600; /* خط شبه عريض */
+}
+
+/* الخلايا (Header and Body Cells) */
+.modern-table th, 
+.modern-table td {
+  padding: 14px 20px; /* مساحة داخلية مريحة */
+}
+
+/* جسم الجدول والحدود */
+.modern-table tbody tr {
+  border-bottom: 1px solid #dddddd; /* خط فاصل خفيف بين الصفوف */
+  background-color: #ffffff; /* خلفية بيضاء للصفوف */
+}
+
+/* تأثير التظليل عند المرور بالفأرة (Hover Effect) */
+.modern-table tbody tr:hover {
+  background-color: #f5f5f5; /* لون رمادي فاتح جداً عند التحديد */
+  cursor: pointer;
+}
+
+/* إزالة الحد السفلي من آخر صف في الجسم */
+.modern-table tbody tr:last-of-type {
+  border-bottom: none; 
+}
+
+
+/* --- تصميم جدول هيكلي بسيط --- */
+.simple-bordered-table {
+  width: 100%;
+  border-collapse: collapse; /* مهم جداً لجعل الحدود متصلة */
+  margin: 25px 0;
+  font-family: sans-serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* ظل خفيف جداً لمظهر احترافي */
+  border-radius: 5px; /* حواف مستديرة قليلاً للجدول بأكمله */
+  overflow: hidden; /* لضمان تطبيق الحواف المستديرة */
+  background-color: #ffffff; /* خلفية بيضاء نقية للجدول كاملاً */
+}
+
+/* رأس الجدول (Header) */
+.simple-bordered-table thead th {
+  background-color: #fafafa; /* رمادي فاتح جداً لرأس الجدول */
+  color: #333; /* لون النص أسود/رمادي داكن */
+  padding: 12px 15px;
+  text-align: right;
+  border-bottom: 1px solid #ddd; /* حد سفلي فاصل */
+  font-weight: 600;
+}
+
+/* جسم الجدول والخلايا */
+.simple-bordered-table tbody td {
+  padding: 12px 15px;
+  color: #555; /* لون نص رمادي لسهولة القراءة */
+  border-bottom: 1px solid #eee; /* حد سفلي خفيف جداً بين الصفوف */
+}
+
+/* تأثير التظليل عند المرور بالفأرة (Hover Effect) */
+.simple-bordered-table tbody tr:hover {
+  background-color: #f9f9f9; /* رمادي فاتح جداً عند التحديد */
+  cursor: pointer;
+}
+
+/* إزالة الحد السفلي من آخر صف في الجسم (لأنه يتعارض مع حافة الجدول المستديرة) */
+.simple-bordered-table tbody tr:last-of-type {
+  border-bottom: none; 
+}
+
+
+/* --- Button Styling --- */
+
+button {
+  background-color: #007bff; /* Primary button color */
+  color: white;
+  padding: 4px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+  margin: 10px;
+  
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* --- Button Styling --- */
+
+.button1 {
+  background-color: #12bf52; /* Primary button color */
+  color: white;
+  padding: 4px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Hand pointer cursor */
+  font-size: 16px;
+    margin: 10px;
+  transition: background-color 0.3s;
+}
+
+.button1:hover {
+  background-color: #077e33; /* Darker blue on hover */
+}
+
+/* Style for disabled buttons */
+.button1:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+

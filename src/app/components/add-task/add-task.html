@@ -1,0 +1,75 @@
+
+
+
+<div class="popup-content"> 
+
+  <h4>إضافة مهمة</h4>
+
+  
+  <form #taskFormRef="ngForm" (ngSubmit)="addTask()" >
+    <label for="tasktitel">عنوان المهمة :</label>
+     
+    <input 
+      type="text" 
+      id="tasktitel" 
+      placeholder="عنوان المهمة"
+      [(ngModel)]="newTask.title" 
+      name="tasktitel"
+      required
+       #taskTitleInput="ngModel"
+    />
+
+  
+  
+<div *ngIf="taskTitleInput.invalid && (taskTitleInput.dirty || taskTitleInput.touched)">
+  <div *ngIf="taskTitleInput.errors?.['required']" style="color: red;">
+ يجب ادخال عنوان المهمة
+  </div>
+</div>
+
+
+
+
+
+
+    <label for="status">حالة المهمة:</label>
+
+  <select 
+    id="status" 
+    name="status" 
+    [(ngModel)]="selectedTaskStatus"
+
+
+  >
+    <!-- Use *ngFor to loop through the array of enum values -->
+    <option *ngFor="let status of TaskStatuss" [value]="status">
+      {{ status }}
+    </option>
+  </select>
+
+  
+    <br>
+
+    <label for="tasktitel">وصف المهمة :</label>
+     <textarea 
+     
+      id="taskDescription" 
+      placeholder="وصف المهمة"
+      [(ngModel)]="newTask.description" 
+      name="description"
+      
+   ></textarea>
+
+
+    <br>
+      <br>
+    <button type="submit" [disabled]="taskFormRef.invalid" >
+      إضافة
+    </button>
+
+    <button class="button1"  (click)="onCancel()" >إلغاء</button>
+  </form>
+
+  <hr>
+ </div>
+  
